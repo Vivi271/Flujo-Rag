@@ -1,0 +1,17 @@
+# Entornos virtuales
+venv/
+env/
+.env
+
+# Caché y compilados
+__pycache__/
+*.pyc
+
+# Bases de datos y almacenamiento local
+chroma_db_eval/
+
+# Archivos del sistema
+.DS_Store
+
+# Opcional: ignorar pdfs generados si no quieres subirlos,
+# pero en este caso necesitas los syllabus (carpeta pdfs), así que no ignoraremos la carpeta pdfs/
